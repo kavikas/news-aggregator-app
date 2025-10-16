@@ -1,0 +1,124 @@
+{
+  "articles": [
+    {
+      "title": "AI Revolutionizes the Tech Industry",
+      "description": "Artificial Intelligence is changing how companies innovate and grow worldwide.",
+      "url": "https://example.com/ai-tech-news",
+      "urlToImage": "https://via.placeholder.com/400"
+    },
+    {
+      "title": "SpaceX Launches Another Starlink Mission",
+      "description": "SpaceX successfully launched another batch of Starlink satellites to improve global internet coverage.",
+      "url": "https://example.com/spacex-news",
+      "urlToImage": "https://via.placeholder.com/400"
+    },
+    {
+      "title": "Google Unveils New Quantum Processor",
+      "description": "Google's latest quantum chip pushes computing speed boundaries.",
+      "url": "https://example.com/google-quantum",
+      "urlToImage": "https://via.placeholder.com/400"
+    },
+    {
+      "title": "India's Chandrayaan-4 Mission Planned for 2026",
+      "description": "ISRO announces its ambitious lunar exploration follow-up mission.",
+      "url": "https://example.com/chandrayaan4",
+      "urlToImage": "https://via.placeholder.com/400"
+    },
+    {
+      "title": "Apple Releases Vision Pro 2",
+      "description": "Apple’s new mixed reality headset gets major design and software upgrades.",
+      "url": "https://example.com/apple-visionpro",
+      "urlToImage": "https://via.placeholder.com/400"
+    },
+    {
+      "title": "Microsoft Integrates AI Across All Office Apps",
+      "description": "Word, Excel, and PowerPoint now feature Copilot AI for smarter productivity.",
+      "url": "https://example.com/microsoft-ai",
+      "urlToImage": "https://via.placeholder.com/400"
+    },
+    {
+      "title": "Amazon Launches Drone Delivery Service",
+      "description": "Amazon Prime Air drones begin delivering small packages in select US cities.",
+      "url": "https://example.com/amazon-drones",
+      "urlToImage": "https://via.placeholder.com/400"
+    },
+    {
+      "title": "Tesla Expands Gigafactory Network to India",
+      "description": "Tesla to set up its first Indian Gigafactory in Gujarat to produce EV batteries.",
+      "url": "https://example.com/tesla-india",
+      "urlToImage": "https://via.placeholder.com/400"
+    },
+    {
+      "title": "Meta Introduces Horizon Workrooms 2.0",
+      "description": "Meta enhances its VR workspace with improved avatars and real-time tools.",
+      "url": "https://example.com/meta-workrooms",
+      "urlToImage": "https://via.placeholder.com/400"
+    },
+    {
+      "title": "Samsung Unveils Galaxy S25 Ultra",
+      "description": "The Galaxy S25 Ultra comes with a new AI camera and titanium body design.",
+      "url": "https://example.com/samsung-s25",
+      "urlToImage": "https://via.placeholder.com/400"
+    },
+    {
+      "title": "NVIDIA Announces Blackwell GPU Architecture",
+      "description": "NVIDIA introduces its most powerful GPU series yet for AI and gaming.",
+      "url": "https://example.com/nvidia-blackwell",
+      "urlToImage": "https://via.placeholder.com/400"
+    },
+    {
+      "title": "Netflix Launches Interactive Shows with AI",
+      "description": "Netflix experiments with AI-driven interactive storytelling experiences.",
+      "url": "https://example.com/netflix-ai",
+      "urlToImage": "https://via.placeholder.com/400"
+    },
+    {
+      "title": "Adobe Adds Firefly AI to Photoshop",
+      "description": "Adobe brings powerful AI-generated image tools to its creative suite.",
+      "url": "https://example.com/adobe-firefly",
+      "urlToImage": "https://via.placeholder.com/400"
+    },
+    {
+      "title": "OpenAI Announces GPT-5 with Enhanced Reasoning",
+      "description": "The latest GPT model shows improved logical reasoning and creativity.",
+      "url": "https://example.com/openai-gpt5",
+      "urlToImage": "https://via.placeholder.com/400"
+    },
+    {
+      "title": "IBM Develops World's First 2nm Chip",
+      "description": "IBM’s 2nm chip breakthrough promises faster performance and energy savings.",
+      "url": "https://example.com/ibm-2nm",
+      "urlToImage": "https://via.placeholder.com/400"
+    },
+    {
+      "title": "Sony Reveals PlayStation 6 Concept Design",
+      "description": "Sony teases the futuristic design of its next-generation gaming console.",
+      "url": "https://example.com/ps6-concept",
+      "urlToImage": "https://via.placeholder.com/400"
+    },
+    {
+      "title": "Twitter (X) Adds Video Monetization for Creators",
+      "description": "Elon Musk’s platform now lets users earn from their video content.",
+      "url": "https://example.com/twitter-video",
+      "urlToImage": "https://via.placeholder.com/400"
+    },
+    {
+      "title": "Intel Launches 15th Gen Core Ultra Processors",
+      "description": "Intel's latest CPUs promise top-tier efficiency and AI integration.",
+      "url": "https://example.com/intel-core-ultra",
+      "urlToImage": "https://via.placeholder.com/400"
+    },
+    {
+      "title": "BYD Overtakes Tesla in EV Sales",
+      "description": "Chinese automaker BYD surpasses Tesla as the world’s largest EV manufacturer.",
+      "url": "https://example.com/byd-ev",
+      "urlToImage": "https://via.placeholder.com/400"
+    },
+    {
+      "title": "Zoom Introduces Real-Time Translation in Meetings",
+      "description": "Zoom users can now access instant language translation during meetings.",
+      "url": "https://example.com/zoom-translate",
+      "urlToImage": "https://via.placeholder.com/400"
+    }
+  ]
+}

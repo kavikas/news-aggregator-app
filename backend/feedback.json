@@ -1,0 +1,27 @@
+[
+  {
+    "name": "kavika",
+    "rating": "1",
+    "comment": "good"
+  },
+  {
+    "name": "yalini",
+    "rating": "3",
+    "comment": "useful "
+  },
+  {
+    "name": "kaavi",
+    "rating": "3",
+    "comment": "very good"
+  },
+  {
+    "name": "shivaani",
+    "rating": "5",
+    "comment": "okay"
+  },
+  {
+    "name": "jeishivani",
+    "rating": "2",
+    "comment": "nice"
+  }
+]
